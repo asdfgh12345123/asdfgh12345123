@@ -1,4 +1,4 @@
-# Weekly AI Digest - Week 46, 2026
+# Weekly AI Digest - Week 47, 2026
 
 > Auto-generated every Monday. Star this repo to stay updated!
 
@@ -26,5 +26,5 @@
 
 ---
 
-*Auto-generated on 2026-11-09 by GitHub Actions*
+*Auto-generated on 2026-11-16 by GitHub Actions*
 *Sponsor this project: [GitHub Sponsors](https://github.com/sponsors/asdfgh12345123)*
